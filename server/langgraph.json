@@ -1,0 +1,11 @@
+{
+    "dockerfile_lines": [],
+    "graphs": {
+        "research_assistant": "./graphs/research.py:research_graph"
+    },
+    "env": "../.env",
+    "python_version": "3.11",
+    "dependencies": [
+        "."
+    ]
+}

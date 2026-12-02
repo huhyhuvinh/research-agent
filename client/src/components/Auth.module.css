@@ -1,0 +1,51 @@
+/* Shared by Login, Register and OAuthSuccess */
+.page {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    /* padding-block (not padding) so Container keeps its horizontal gutters */
+    padding-block: 32px;
+}
+
+.box {
+    width: 100%;
+}
+
+.brand {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--mui-palette-text-secondary);
+}
+
+.title {
+    margin: 32px 0 24px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.divider {
+    margin: 24px 0;
+    font-size: 0.8rem;
+    color: var(--mui-palette-text-secondary);
+}
+
+.oauthRow {
+    display: flex;
+    gap: 12px;
+}
+
+.footer {
+    margin-top: 24px;
+}
+
+.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    min-height: 100vh;
+}

@@ -1,0 +1,31 @@
+.composer {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    padding: 8px 8px 8px 16px;
+    border-radius: 24px;
+}
+
+.composer:focus-within {
+    border-color: var(--mui-palette-primary-main);
+}
+
+.input {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    padding: 4px 0;
+}
+
+.send {
+    background: var(--mui-palette-primary-main);
+    color: var(--mui-palette-primary-contrastText);
+}
+
+.send:hover {
+    background: var(--mui-palette-primary-dark);
+}
+
+/* MUI state classes are global, so they must be wrapped in :global() inside a module */
+.send:global(.Mui-disabled) {
+    background: var(--mui-palette-action-disabledBackground);
+}

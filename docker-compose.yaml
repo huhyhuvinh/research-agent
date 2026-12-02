@@ -1,0 +1,26 @@
+services:
+  backend:
+    image: research-agent-backend
+    build: ./server
+    env_file:
+      - ./server/.env
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_PASSWORD: example
+    volumes:
+      - pgdata:/var/lib/postgresql
+
+  frontend:
+    image: research-agent-frontend
+    build: ./client
+    ports:
+      - 8080:80
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:

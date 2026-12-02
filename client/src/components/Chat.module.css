@@ -1,0 +1,93 @@
+/* empty state: composer centered */
+.emptyWrap {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px 8vh;
+}
+
+.emptyInner {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 720px;
+}
+
+/* conversation state: scrolling turns + composer docked at the bottom */
+.layout {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.scroll {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 20px 32px;
+}
+
+.dock {
+    padding: 0 20px 20px;
+}
+
+.dockInner {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* a single turn */
+.turn {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.userBubble {
+    align-self: flex-end;
+    max-width: 85%;
+    padding: 10px 16px;
+    border-radius: 14px 14px 4px 14px;
+}
+
+.userText {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.pending {
+    font-family: var(--font-serif);
+    font-style: italic;
+}
+
+.stepsTitle {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+}
+
+.stepList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.stepTime {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    opacity: 0.75;
+}
+
+.stepLabel {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+}

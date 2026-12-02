@@ -17,6 +17,8 @@ The app is split into a FastAPI backend that runs a [LangGraph](https://langchai
 
 ## Architecture
 
+### Agentic workflow
+
 ```mermaid
 ---
 config:
@@ -39,10 +41,10 @@ graph TD;
 	synthesize_answer -.-> __end__;
 	synthesize_answer -.-> summarize_conversation;
 	summarize_conversation --> __end__;
-	classDef default fill:#f2f0ff,line-height:1.2
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
 ```
+
+### Application architecture
+
 
 ## Tech stack
 

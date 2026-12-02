@@ -9,8 +9,8 @@ import sqlite3
 
 load_dotenv()
 
-DB_PATH = "../data/db.sqlite3"
-PERSIST_DIR = "../data/chroma_db"
+DB_PATH = "./data/db.sqlite3"
+PERSIST_DIR = "./data/chroma_db"
 COLLECTION_NAME = "research_papers"
 
 embeddings = CloudflareWorkersAIEmbeddings(
